@@ -19,14 +19,8 @@
 | [miyabao-box](https://github.com/mosthansomeboy/miyabao-box) | 母婴电商双端高保真原型：商品数据建模、4 类垂直 Agent 话术配置、库存 / 优惠券 / 售后交易规则闭环 |
 | [resume-miniprogram](https://github.com/mosthansomeboy/resume-miniprogram) | 个人简历微信小程序：页面组件、简历数据源与运行截图 |
 
-## 实习经历
-
-**宁波某安全技术有限公司 · 渗透测试实习**（2026.06 - 2026.09）
-
-- 协助 Web 应用与系统渗透测试，负责信息收集与资产梳理，完成端口、服务及技术栈探测，整理测试数据 100+ 条
-- 使用 Nmap、Burp Suite 执行漏洞扫描，验证 SQL 注入、XSS、越权等漏洞并输出影响评估；独立编写渗透测试报告
 
 ## 联系
 
-- 邮箱：202428114121@zut.edu.cn
+- 邮箱：202428114121@zut.edu.cn /  3298854937@qq.com
 
