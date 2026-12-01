@@ -12,12 +12,32 @@
 
 ## 项目
 
+### 应用开发
+
 | 仓库 | 说明 |
 | --- | --- |
-| `course-work`（私有） | 课程作业汇总：计算机网络、Python、密码学、编译原理、NLP、并行程序设计等实验代码、报告与成果截图 |
-| [minic-compiler](https://github.com/mosthansomeboy/minic-compiler) | 类 C 子集编译器：手写 DFA 词法分析、递归下降语法分析、AST 与符号表语义检查，Python 标准库实现 |
-| [miyabao-box](https://github.com/mosthansomeboy/miyabao-box) | 母婴电商双端高保真原型：商品数据建模、4 类垂直 Agent 话术配置、库存 / 优惠券 / 售后交易规则闭环 |
-| [resume-miniprogram](https://github.com/mosthansomeboy/resume-miniprogram) | 个人简历微信小程序：页面组件、简历数据源与运行截图 |
+| [diet-notebook](https://github.com/mosthansomeboy/diet-notebook) | 食卡日记 · 饮食记录微信小程序：原生小程序 + 云开发，4 个云函数、839 条食物库、营养计算内核、RAG 检索层与 OCR 营养成分识别 |
+| [miyabao-box](https://github.com/mosthansomeboy/miyabao-box) | 母婴电商双端高保真原型：27 字段商品建模、4 类垂直 Agent 话术配置、库存 / 优惠券 / 售后交易规则闭环 |
+
+### 算法与语言
+
+| 仓库 | 说明 |
+| --- | --- |
+| [minic-compiler](https://github.com/mosthansomeboy/minic-compiler) | 类 C 子集编译器：手写 DFA 词法分析、递归下降语法分析、AST 与符号表语义检查，纯 Python 标准库实现 |
+| [nlp-labs](https://github.com/mosthansomeboy/nlp-labs) | NLP 三组实验：CRF 分词与词性标注、NER、Transformer 机器翻译、Word2Vec / TF-IDF |
+
+### 安全
+
+| 仓库 | 说明 |
+| --- | --- |
+| [crypto-chat](https://github.com/mosthansomeboy/crypto-chat) | Python 加密通信程序：TA 证书签发、DH / STS 密钥协商、DES-OFB 加密传输 |
+| [privacy-anonymization](https://github.com/mosthansomeboy/privacy-anonymization) | 数据脱敏与 k-匿名：泛化方案寻优、l-多样性与 t-接近性评估、三类攻击验证 |
+
+### 课程归档
+
+| 仓库 | 说明 |
+| --- | --- |
+| [course-work](https://github.com/mosthansomeboy/course-work) | 本科课程作业合集：计算机网络、计组、密码学、数学建模、Python、编译原理、NLP、大数据安全、微信小程序等实验代码与报告，供学弟学妹参考 |
 
 
 ## 联系
